@@ -790,7 +790,7 @@ ansible-playbook main.yaml -K
   hosts: localhost
   connection: local
   become: true
-  gather: true
+  gather_facts: true
 
   vars:
     _mirror_repo: "mirror.ps.kz"
