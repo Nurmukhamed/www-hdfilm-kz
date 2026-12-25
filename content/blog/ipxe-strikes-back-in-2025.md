@@ -803,17 +803,17 @@ ansible-playbook main.yaml -K
             url: 'https://%s/debian/dists/%s/main/installer-amd64/current/images/netboot/netboot.tar.gz'
           - name: trixie
             major: '13'
-            minor: '6'
+            minor: '8'
             url: 'https://%s/debian/dists/%s/main/installer-amd64/current/images/netboot/netboot.tar.gz'
       - name: RockyLinux
         versions:
           - major: '10'
-            minor: '2'
+            minor: '3'
             # urls:
             #  - 'https://mirror.ps.kz/rocky/10.2/BaseOS/x86_64/os/images/pxeboot/initrd.img'
             #  - 'https://mirror.ps.kz/rocky/10.2/BaseOS/x86_64/os/images/pxeboot/vmlinuz'
           - major: '9'
-            minor: '8'
+            minor: '9'
             # urls:
             #  - https://mirror.ps.kz/rocky/9.8/BaseOS/x86_64/os/images/pxeboot/initrd.img
             #  - https://mirror.ps.kz/rocky/9.8/BaseOS/x86_64/os/images/pxeboot/vmlinuz
